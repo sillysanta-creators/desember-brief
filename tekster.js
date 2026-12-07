@@ -45,7 +45,7 @@ const T = {
    "rulesTitle": "Regler for begge",
    "rules": [
     "Bare tilbudet i Norge. Aldri «40 % på alt», for tilbudet gjelder når du kjøper to eller flere varer.",
-    "Spill gjerne på at det er kort tid igjen til jul, men uten datoer eller løfter om levering. Leveringsfristen legger vi i annonseteksten."
+    "Spill gjerne på at det er kort tid igjen til jul, men uten datoer eller løfter om levering."
    ]
   },
   "hh": {
@@ -189,7 +189,7 @@ const T = {
    "rules": [
     "Bara erbjudandet i Sverige. Aldrig «på allt», och aldrig ett annat lands erbjudande.",
     "Rabatten varierar mellan mönstren, så säg aldrig en fast procent om pyjamasen du visar om du inte har kollat den i butiken. «Upp till 50 %» eller «vissa upp till 50 %» går bra.",
-    "Spela gärna på att det är kort tid kvar till jul, men utan datum eller löften om leverans. Sista leveransdag lägger vi i annonstexten."
+    "Spela gärna på att det är kort tid kvar till jul, men utan datum eller löften om leverans."
    ]
   },
   "hh": {
@@ -332,7 +332,7 @@ const T = {
    "rulesTitle": "Regler for begge",
    "rules": [
     "Kun tilbuddet i Danmark. Aldrig «på alt», for HappyHoodies er ikke med, og aldrig et andet lands tilbud.",
-    "Spil gerne på, at der ikke er lang tid til jul, men uden datoer eller løfter om levering. Leveringsfristen skriver vi i annonceteksten."
+    "Spil gerne på, at der ikke er lang tid til jul, men uden datoer eller løfter om levering."
    ]
   },
   "hh": {
@@ -476,7 +476,7 @@ const T = {
    "rules": [
     "Vain Suomen tarjous. Älä koskaan sano «kaikesta», äläkä käytä toisen maan tarjousta.",
     "Alennus vaihtelee malleittain. Älä siis sano kiinteää prosenttia näyttämästäsi pyjamasta, ellet ole tarkistanut sitä kaupasta. «Jopa 50 %» tai «osa jopa 50 %» käy.",
-    "Voit hyvin tuoda esiin, että jouluun on enää vähän aikaa, mutta ilman päivämääriä tai lupauksia toimituksesta. Toimituksen takarajan lisäämme mainostekstiin."
+    "Voit hyvin tuoda esiin, että jouluun on enää vähän aikaa, mutta ilman päivämääriä tai lupauksia toimituksesta."
    ]
   },
   "hh": {
@@ -620,7 +620,7 @@ const T = {
    "rules": [
     "Nur das Angebot in Deutschland. Nie «auf alles», und nie das Angebot eines anderen Landes.",
     "Der Rabatt ist je nach Design unterschiedlich. Nenne also nie einen festen Prozentsatz für den Pyjama, den du zeigst, außer du hast ihn im Shop geprüft. «Bis zu 50 %» oder «manche bis zu 50 %» ist in Ordnung.",
-    "Spiel gern damit, dass es nicht mehr lange bis Weihnachten ist, aber ohne Daten oder Lieferversprechen. Den Liefertermin schreiben wir in den Anzeigentext."
+    "Spiel gern damit, dass es nicht mehr lange bis Weihnachten ist, aber ohne Daten oder Lieferversprechen."
    ]
   },
   "hh": {
@@ -763,7 +763,7 @@ const T = {
    "rulesTitle": "Regels voor allebei",
    "rules": [
     "Alleen de aanbieding in Nederland. Nooit «op alles», want HappyHoodies doen niet mee, en nooit de aanbieding van een ander land.",
-    "Speel gerust in op dat het niet lang meer duurt tot kerst, maar zonder data of beloftes over levering. De leverdatum zetten wij in de advertentietekst."
+    "Speel gerust in op dat het niet lang meer duurt tot kerst, maar zonder data of beloftes over levering."
    ]
   },
   "hh": {
@@ -906,7 +906,7 @@ const T = {
    "rulesTitle": "Rules for both",
    "rules": [
     "Only the UK offer. Never «50% off everything», because HappyHoodies are not included, and never another country's offer.",
-    "Feel free to play on there being little time left before Christmas, but without dates or delivery promises. We put the delivery deadline in the ad copy."
+    "Feel free to play on there being little time left before Christmas, but without dates or delivery promises."
    ]
   },
   "hh": {
